@@ -18,3 +18,19 @@
 .downloadAlwaysUseSystemDefaultMenuItem {
   display: none !important;
 }
+
+/* Sidebery panel settings */
+
+:root {
+  --sidebar-min-width: 65px;
+}
+
+#sidebar-box, #sidebar {
+  min-width: var(--sidebar-min-width) !important;
+}
+
+#sidebar-panel-header { display: none; }
+
+/* Hide "Take Screenshot" */
+@namespace url(http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul);
+#context-screenshot { display: none !important; }
